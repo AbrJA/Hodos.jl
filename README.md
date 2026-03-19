@@ -14,3 +14,15 @@ PkgEval:
 
 [pkgeval-img]: https://juliaci.github.io/NanosoldierReports/pkgeval_badges/E/Example.svg
 [pkgeval-url]: https://juliaci.github.io/NanosoldierReports/pkgeval_badges/E/Example.html
+
+
+
+# 1. Instantiate the project and develop Hodos
+cd examples/App && julia --project=. -e 'using Pkg; Pkg.develop(path="../..")'
+
+# 2. Compile with juliac
+cd ../..
+juliac --output-exe app_exe --trim=safe --experimental examples/App
+
+# 3. Run it 
+./app_exe ; echo EXIT_CODE: $? 

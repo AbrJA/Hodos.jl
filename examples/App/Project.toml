@@ -1,0 +1,7 @@
+name = "App"
+uuid = "6decfd26-9ae8-4ba5-9907-e51487fd1ce1"
+version = "0.1.0"
+authors = ["AbrJA <abraham.jaimes.mx@gmail.com>"]
+
+[deps]
+Hodos = "71d82a16-eccd-488f-b0a7-c6756958820f"
